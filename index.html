@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Welcome to my website</h1>
+        <nav>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#list">List</a></li>
+                <li><a href="#table">Table</a></li>
+                <li><a href="#form">Form</a></li>
+                <li><a href="#media">Media</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+     <section id="about">
+        <h2>About Me</h2>
+        <p>Hello, My name is <strong>John Doe</strong>.I am a <em>Web Developer</em> passionate 
+        about creating new websites
+        </p>
+     </section>
+    
+     <section id="list">
+        <h2>Lists Example</h2>
+        <h3>Ordered List</h3>
+        <ol>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>javasript</li>
+        </ol>
+
+        <h3>Unordered List</h3>
+        <ul>
+            <li>Apple</li>
+            <li>Banana</li>
+            <li>Cherry</li>
+
+        </ul>
+
+        <h3>Definition list</h3>
+        <dl>
+            <dt>HTML</dt>
+            <dd>Hyper Text Markup Language</dd>
+            <dt>CSS</dt>
+            <dd>Cascading Style Sheets</dd>
+        </dl>
+     </section>
+
+     <section id="table">
+        <h2>sample table</h2>
+        <table border="1">
+            <tr>
+                <th>Name</th>
+                <th>Age</th>
+                <th>City</th>
+
+            </tr>
+              <tr>
+                <td>Alice</td>
+                <td>25</td>
+                <td>New York</td>
+              </tr>
+
+            </tr>
+            <tr>
+              <td>Bob</td>
+              <td>30</td>
+              <td>Los Ageles</td>
+            </tr>
+        </table>
+     </section>
+
+     <section id="form">
+        <h2>Contact Form</h2>
+        <form action="#" method="post">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required><br> <br>
+            <label for="email">Email</label>
+            <input type="email" id="emaol" name="email" required><br> <br>
+            <label for="message">Message</label><br>
+            <textarea id="message" name="message" rows="4" cols="30"></textarea>
+            <br><br>
+
+            <label for="gender">Gender:</label>
+            <input type="radio" name="gender" value="male"> Male
+            <input type="radio" name="gender" value="female"> Female<br><br>
+
+            <label for="hobby">Select Hobby:</label>
+            <select id="hobby" name="hobby">
+            <option value="reading">Reading</option>
+            <option value="traveling">Traveling</option>
+            <option value="sports">Sports</option>
+            </select><br><br>
+
+            <button type="submit">Submit</button>
+            </form>
+         </section>
+
+            <section id="media">
+                <h2>Media Content</h2>
+                <h3>Image</h3>
+                <img src="https://th.bing.com/th/id/R.988765ea6a04e18c93976515ea50ca62?rik=zMWCxyxiW9uR9g&riu=http%3a%2f%2fgetwallpapers.com%2fwallpaper%2ffull%2fe%2fa%2fc%2f460547.jpg&ehk=NJuTqIMzv8w%2f7FnCvK1LlzzpH0Jn0fYJ0fUH%2bhDw31E%3d&risl=&pid=ImgRaw&r=0" alt="Nature">
+                <h3>Audio</h3>
+                <audio controls>
+                <source src="sample.mp3" type="audio/mpeg">
+                    Your browser does not support the audio element.
+
+               </audio>
+               <h3>Video</h3>
+               <video controls width="400">
+                <source src="sample.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+               </video>
+            </section>
+
+    
+
+
+
+</body>
+</html>
